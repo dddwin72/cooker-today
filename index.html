@@ -195,7 +195,7 @@ button { cursor: pointer; }
 .foot ul { margin: 8px 0 0; padding-left: 1.2em; columns: 2 260px; overflow-wrap: anywhere; }
 .foot a { color: inherit; }
 </style>
-<link rel="stylesheet" href="kcal.css">
+<link rel="stylesheet" href="kcal.css?v=20261213b">
 </head>
 <body>
 <nav class="tabs" aria-label="화면">
@@ -289,10 +289,11 @@ button { cursor: pointer; }
   <section class="block kcal-result" id="kcal-result" aria-label="열량 계산 결과" hidden></section>
 </main>
 
-<script src="logic.js"></script>
-<script src="photos.js"></script>
-<script src="client.js"></script>
-<script src="kcal.js"></script>
+<!-- 스크립트나 스타일을 고치면 ?v= 값을 바꾼다: 휴대폰이 예전 파일을 붙잡지 않게 한다 -->
+<script src="logic.js?v=20261213b"></script>
+<script src="photos.js?v=20261213b"></script>
+<script src="client.js?v=20261213b"></script>
+<script src="kcal.js?v=20261213b"></script>
 <script>
 (function () {
   'use strict';
