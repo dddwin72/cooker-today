@@ -6,6 +6,7 @@
 - 웹페이지: `index.html`, `client.js`, `kcal.js`, `kcal.css`, 공용 로직 `logic.js`, 참고 사진 `photos/`
 - 서버: `functions/` (Firebase Cloud Functions, `/api/ask`)
 - 배포: [DEPLOY.md](DEPLOY.md)
+- 처음 설계와 계획: [docs/design.md](docs/design.md), [docs/plan.md](docs/plan.md)
 
 ## 테스트
 
