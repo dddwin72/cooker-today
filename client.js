@@ -1,5 +1,13 @@
 /* 냉장고 요리사: Claude 에 묻는 부분과 사진 줄이기. 두 화면(냉장고 요리, 사진 칼로리)이 같이 쓴다.
    claude.ai 아티팩트 안에서는 window.claude 로, 일반 웹사이트에서는 우리 서버(/api/ask)로 묻는다. */
+/* 오래된 휴대폰 브라우저(iOS 13 이하 등)에 없는 replaceChildren 을 채운다. */
+if (typeof Element !== 'undefined' && !Element.prototype.replaceChildren) {
+  Element.prototype.replaceChildren = function () {
+    while (this.firstChild) this.removeChild(this.firstChild);
+    this.append.apply(this, arguments);
+  };
+}
+
 (function () {
   'use strict';
   var L = window.FridgeLogic;
